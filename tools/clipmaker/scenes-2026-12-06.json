@@ -1,0 +1,251 @@
+{
+ "nap": {
+  "char": "ninja",
+  "seed": 201,
+  "nestMin": 12,
+  "bio": 0,
+  "power": {
+   "type": "nap",
+   "dx": 0,
+   "dr": 2
+  },
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 4
+   },
+   {
+    "type": "bunny",
+    "dx": 2,
+    "dr": 7
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 10
+   }
+  ],
+  "nestAt": 12
+ },
+ "brr": {
+  "char": "cowboy",
+  "seed": 207,
+  "nestMin": 13,
+  "bio": 2,
+  "critters": [
+   {
+    "type": "bunny",
+    "dx": -2,
+    "dr": 3
+   },
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 5
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 8
+   },
+   {
+    "type": "duck",
+    "dx": 1,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13
+ },
+ "yoink": {
+  "char": "astro",
+  "seed": 211,
+  "nestMin": 12,
+  "bio": 0,
+  "pause": {
+   "after": 2,
+   "ms": 600
+  },
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 3
+   },
+   {
+    "type": "bunny",
+    "dx": 2,
+    "dr": 5
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 8
+   }
+  ],
+  "nestAt": 12
+ },
+ "maze": {
+  "char": "wizard",
+  "seed": 223,
+  "nestMin": 14,
+  "bio": 1,
+  "maze": [
+   3,
+   6,
+   9,
+   12
+  ],
+  "mazeGaps": [
+   -5,
+   4,
+   5
+  ],
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 2
+   },
+   {
+    "type": "bunny",
+    "dx": 2,
+    "dr": 5
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 8
+   },
+   {
+    "type": "duck",
+    "dx": 1,
+    "dr": 11
+   }
+  ],
+  "nestAt": 14
+ },
+ "eight": {
+  "char": "pirate",
+  "seed": 229,
+  "nestMin": 17,
+  "bio": 1,
+  "ms": 360,
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 2
+   },
+   {
+    "type": "bunny",
+    "dx": 1,
+    "dr": 4
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 6
+   },
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 8
+   },
+   {
+    "type": "bunny",
+    "dx": -1,
+    "dr": 10
+   },
+   {
+    "type": "piglet",
+    "dx": 2,
+    "dr": 12
+   },
+   {
+    "type": "duck",
+    "dx": -1,
+    "dr": 14
+   },
+   {
+    "type": "gold",
+    "dx": 1,
+    "dr": 16
+   }
+  ],
+  "nestAt": 17
+ },
+ "meatball": {
+  "char": "chef",
+  "seed": 233,
+  "nestMin": 13,
+  "bio": 0,
+  "rollers": [
+   {
+    "dr": 5,
+    "dir": 1,
+    "spd": 3,
+    "xs": [
+     2
+    ],
+    "spawn": true
+   },
+   {
+    "dr": 9,
+    "dir": -1,
+    "spd": 3,
+    "xs": [
+     -2
+    ],
+    "spawn": true
+   }
+  ],
+  "critters": [
+   {
+    "type": "piglet",
+    "dx": -2,
+    "dr": 3
+   },
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 7
+   },
+   {
+    "type": "bunny",
+    "dx": -1,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13
+ },
+ "spacegold": {
+  "char": "astro",
+  "seed": 241,
+  "nestMin": 12,
+  "bio": 1,
+  "critters": [
+   {
+    "type": "gold",
+    "dx": -2,
+    "dr": 3
+   },
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 5
+   },
+   {
+    "type": "gold",
+    "dx": -1,
+    "dr": 8
+   },
+   {
+    "type": "gold",
+    "dx": 2,
+    "dr": 10
+   }
+  ],
+  "nestAt": 12
+ }
+}

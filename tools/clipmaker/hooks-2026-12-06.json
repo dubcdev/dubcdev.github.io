@@ -1,0 +1,9 @@
+{
+ "nap":       {"file":"2026-12-06-sleepy-hawk.mp4","lines":["SLEEPY HAWK","shhh, the hawk is napping"]},
+ "brr":       {"file":"2026-12-07-brr-zone.mp4","lines":["THE BRR ZONE","a chilly critter rescue"]},
+ "yoink":     {"file":"2026-12-08-hawk-yoink.mp4","lines":["HAWK: YOINK!","never dawdle with a parade"]},
+ "maze":      {"file":"2026-12-09-hedge-maze.mp4","lines":["HEDGE MAZE","find the gaps, save 4 critters"]},
+ "eight":     {"file":"2026-12-10-eight-critters.mp4","lines":["8 LOST CRITTERS","one BIG family home"]},
+ "meatball":  {"file":"2026-12-11-meatball-lanes.mp4","lines":["MEATBALL LANES","Chef Snake hops right past"]},
+ "spacegold": {"file":"2026-12-12-deep-space.mp4","lines":["DEEP SPACE RESCUE","golden ducklings count triple"]}
+}

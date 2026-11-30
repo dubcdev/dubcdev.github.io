@@ -38,6 +38,11 @@ async (cfg) => {
   /* water lane with lily pads only where the snake hops (pads never dip) */
   for (const dr of (cfg.water || [])) { const row = rows[head.r + dr]; row.lane = 'water'; row.pads = {}; for (let c = 0; c < W; c++) row.cells[c] = 2;
     const cols = new Set(visit[head.r + dr] || []); for (const c of (cfg.extraPads || [])) cols.add(wrap(head.x + c)); for (const c of cols) { row.cells[c] = 0; row.pads[c] = { dip: false, ph: 0 }; } }
+  /* hedge maze: hedge rows with gaps only where the snake hops (+ decoy gaps) */
+  for (const dr of (cfg.maze || [])) { const row = rows[head.r + dr]; for (let c = 0; c < W; c++) row.cells[c] = 1;
+    const cols = new Set(visit[head.r + dr] || []); for (const c of (cfg.mazeGaps || [])) cols.add(wrap(head.x + c)); for (const c of cols) row.cells[c] = 0; }
+  /* show a given area of this snake's world (e.g. 2 = cowboy's Brr Zone) */
+  if (cfg.bio !== undefined) for (let r = head.r - 15; r < head.r + 70; r++) if (rows[r]) rows[r].bio = cfg.bio;
   /* full hedge walls (for the Ghost power-up) */
   for (const dr of (cfg.hedges || [])) { const row = rows[head.r + dr]; for (let c = 0; c < W; c++) row.cells[c] = 1; }
   /* rolling hazards: {dr, dir, spd, xs:[offsets from the snake's column]} */
@@ -47,7 +52,10 @@ async (cfg) => {
   await sleep(cfg.lead || 700);
   const hop = async (dx, dy) => { G.idle = 0; t.turn(dx, dy); await sleep(cfg.ms || 390); spawnCheck(G.snake[0].r); };
   let x = head.x, r = head.r;
+  let ti = 0;
   for (const tg of targets) {
+    if (cfg.pause && ti === cfg.pause.after) { const s0 = G.R.stolen, t0 = Date.now(); while (G.R.stolen === s0 && Date.now() - t0 < (cfg.pause.max || 12000)) await sleep(50); await sleep(cfg.pause.ms || 700); }
+    ti++;
     while (r < tg.r - 1) { await hop(0, 1); r++; }
     let d = tg.c - x; if (d > 6) d -= 12; if (d < -6) d += 12;
     while (d !== 0) { const s = Math.sign(d); await hop(s, 0); x = wrap(x + s); d -= s; }
@@ -55,7 +63,7 @@ async (cfg) => {
   }
   while (r < nest) { await hop(0, 1); r++; }
   await sleep(cfg.tail || 1600);
-  return {ok: true, nest, start: head.r, rescued: G.rescued};
+  return {ok: true, nest, start: head.r, rescued: G.rescued, stolen: G.R.stolen};
 }
 """
 
