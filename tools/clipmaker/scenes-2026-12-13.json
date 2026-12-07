@@ -1,0 +1,339 @@
+{
+ "potion": {
+  "char": "wizard",
+  "seed": 307,
+  "nestMin": 13,
+  "bio": 1,
+  "water": [
+   4,
+   7
+  ],
+  "extraPads": [
+   -4,
+   3,
+   5
+  ],
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 3
+   },
+   {
+    "type": "bunny",
+    "dx": 2,
+    "dr": 6
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 9
+   },
+   {
+    "type": "duck",
+    "dx": 1,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "barrels": {
+  "char": "pirate",
+  "seed": 311,
+  "nestMin": 13,
+  "bio": 1,
+  "rollers": [
+   {
+    "dr": 4,
+    "dir": 1,
+    "spd": 3,
+    "xs": [
+     2
+    ],
+    "spawn": true
+   },
+   {
+    "dr": 8,
+    "dir": -1,
+    "spd": 3,
+    "xs": [
+     -2
+    ],
+    "spawn": true
+   }
+  ],
+  "critters": [
+   {
+    "type": "bunny",
+    "dx": 2,
+    "dr": 2
+   },
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 6
+   },
+   {
+    "type": "piglet",
+    "dx": 1,
+    "dr": 10
+   },
+   {
+    "type": "duck",
+    "dx": -1,
+    "dr": 12
+   }
+  ],
+  "nestAt": 14,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "dojo": {
+  "char": "ninja",
+  "seed": 313,
+  "nestMin": 12,
+  "bio": 1,
+  "water": [
+   4,
+   10
+  ],
+  "extraPads": [
+   -3,
+   4
+  ],
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 3
+   },
+   {
+    "type": "bunny",
+    "dx": 2,
+    "dr": 6
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 9
+   }
+  ],
+  "nestAt": 12,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "tumble": {
+  "char": "cowboy",
+  "seed": 317,
+  "nestMin": 13,
+  "bio": 1,
+  "rollers": [
+   {
+    "dr": 5,
+    "dir": 1,
+    "spd": 3,
+    "xs": [
+     2
+    ],
+    "spawn": true
+   },
+   {
+    "dr": 9,
+    "dir": -1,
+    "spd": 3,
+    "xs": [
+     -2
+    ],
+    "spawn": true
+   }
+  ],
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -1,
+    "dr": 3
+   },
+   {
+    "type": "piglet",
+    "dx": 2,
+    "dr": 7
+   },
+   {
+    "type": "bunny",
+    "dx": -2,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "moongoo": {
+  "char": "astro",
+  "seed": 331,
+  "nestMin": 13,
+  "bio": 0,
+  "water": [
+   4,
+   7
+  ],
+  "extraPads": [
+   -4,
+   4
+  ],
+  "critters": [
+   {
+    "type": "gold",
+    "dx": 2,
+    "dr": 3
+   },
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 6
+   },
+   {
+    "type": "bunny",
+    "dx": 1,
+    "dr": 9
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "pantry": {
+  "char": "chef",
+  "seed": 337,
+  "nestMin": 14,
+  "bio": 1,
+  "ms": 360,
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 2
+   },
+   {
+    "type": "bunny",
+    "dx": 1,
+    "dr": 4
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 6
+   },
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 8
+   },
+   {
+    "type": "bunny",
+    "dx": -1,
+    "dr": 10
+   },
+   {
+    "type": "gold",
+    "dx": 1,
+    "dr": 12
+   }
+  ],
+  "nestAt": 14,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "spooky": {
+  "char": "cowboy",
+  "seed": 347,
+  "nestMin": 14,
+  "bio": 3,
+  "water": [
+   8
+  ],
+  "extraPads": [
+   -3,
+   4
+  ],
+  "critters": [
+   {
+    "type": "bunny",
+    "dx": -2,
+    "dr": 2
+   },
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 4
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 7
+   },
+   {
+    "type": "duck",
+    "dx": 1,
+    "dr": 10
+   },
+   {
+    "type": "bunny",
+    "dx": -1,
+    "dr": 12
+   }
+  ],
+  "nestAt": 14,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "potion":  {"file":"2026-12-13-potion-river.mp4","lines":["POTION RIVER","hop the pads, save 4 critters"]},
+ "barrels": {"file":"2026-12-14-shipwreck-rescue.mp4","lines":["SHIPWRECK RESCUE","Pirate Snake finds 4 critters"]},
+ "dojo":    {"file":"2026-12-15-moonlit-dojo.mp4","lines":["MOONLIT DOJO","hop across the koi pond"]},
+ "tumble":  {"file":"2026-12-16-crunchy-leaves.mp4","lines":["CRUNCHY LEAVES","Cowboy Snake rounds 'em up"]},
+ "moongoo": {"file":"2026-12-17-space-goo.mp4","lines":["SPACE GOO","hop across it on the Moon"]},
+ "pantry":  {"file":"2026-12-18-pantry-parade.mp4","lines":["PANTRY PARADE","6 critters, one BIG family"]},
+ "spooky":  {"file":"2026-12-19-spooky-ish.mp4","lines":["SPOOKY-ISH","only a little bit spooky"]}
+}
