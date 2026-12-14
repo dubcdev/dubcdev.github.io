@@ -1,0 +1,317 @@
+{
+ "beach": {
+  "char": "pirate",
+  "seed": 401,
+  "nestMin": 12,
+  "bio": 0,
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 3
+   },
+   {
+    "type": "gold",
+    "dx": 2,
+    "dr": 6
+   },
+   {
+    "type": "bunny",
+    "dx": -1,
+    "dr": 9
+   },
+   {
+    "type": "piglet",
+    "dx": 1,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "bamboo": {
+  "char": "ninja",
+  "seed": 409,
+  "nestMin": 13,
+  "bio": 0,
+  "maze": [
+   5,
+   9
+  ],
+  "mazeGaps": [
+   -4,
+   4
+  ],
+  "critters": [
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 3
+   },
+   {
+    "type": "bunny",
+    "dx": -2,
+    "dr": 7
+   },
+   {
+    "type": "piglet",
+    "dx": 1,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "magnet": {
+  "char": "chef",
+  "seed": 419,
+  "nestMin": 15,
+  "bio": 0,
+  "ms": 420,
+  "lead": 1100,
+  "tail": 2300,
+  "power": {
+   "type": "magnet",
+   "dx": 0,
+   "dr": 2
+  },
+  "critters": [
+   {
+    "type": "duck",
+    "dx": 0,
+    "dr": 7
+   },
+   {
+    "type": "bunny",
+    "dx": 0,
+    "dr": 11
+   }
+  ],
+  "offPath": [
+   {
+    "type": "piglet",
+    "dx": 2,
+    "dr": 4
+   },
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 5
+   },
+   {
+    "type": "bunny",
+    "dx": 2,
+    "dr": 8
+   },
+   {
+    "type": "gold",
+    "dx": -2,
+    "dr": 9
+   }
+  ],
+  "nestAt": 15,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "golden": {
+  "char": "astro",
+  "seed": 421,
+  "nestMin": 12,
+  "bio": 0,
+  "critters": [
+   {
+    "type": "gold",
+    "dx": -2,
+    "dr": 3
+   },
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 6
+   },
+   {
+    "type": "gold",
+    "dx": -1,
+    "dr": 9
+   }
+  ],
+  "nestAt": 12,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "snowy": {
+  "char": "cowboy",
+  "seed": 431,
+  "nestMin": 13,
+  "bio": 2,
+  "water": [
+   7
+  ],
+  "extraPads": [
+   -4,
+   4
+  ],
+  "critters": [
+   {
+    "type": "bunny",
+    "dx": 2,
+    "dr": 3
+   },
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 5
+   },
+   {
+    "type": "piglet",
+    "dx": 1,
+    "dr": 9
+   },
+   {
+    "type": "duck",
+    "dx": -1,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "family": {
+  "char": "ninja",
+  "seed": 433,
+  "nestMin": 15,
+  "bio": 1,
+  "ms": 350,
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -2,
+    "dr": 2
+   },
+   {
+    "type": "bunny",
+    "dx": 1,
+    "dr": 4
+   },
+   {
+    "type": "piglet",
+    "dx": -1,
+    "dr": 6
+   },
+   {
+    "type": "duck",
+    "dx": 2,
+    "dr": 8
+   },
+   {
+    "type": "gold",
+    "dx": -1,
+    "dr": 10
+   },
+   {
+    "type": "bunny",
+    "dx": 1,
+    "dr": 12
+   },
+   {
+    "type": "duck",
+    "dx": -1,
+    "dr": 13
+   }
+  ],
+  "nestAt": 15,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ },
+ "crystal": {
+  "char": "wizard",
+  "seed": 439,
+  "nestMin": 13,
+  "bio": 1,
+  "rollers": [
+   {
+    "dr": 5,
+    "dir": 1,
+    "spd": 3,
+    "xs": [
+     2
+    ],
+    "spawn": true
+   },
+   {
+    "dr": 9,
+    "dir": -1,
+    "spd": 3,
+    "xs": [
+     -2
+    ],
+    "spawn": true
+   }
+  ],
+  "critters": [
+   {
+    "type": "duck",
+    "dx": -1,
+    "dr": 3
+   },
+   {
+    "type": "piglet",
+    "dx": 2,
+    "dr": 7
+   },
+   {
+    "type": "bunny",
+    "dx": -2,
+    "dr": 11
+   }
+  ],
+  "nestAt": 13,
+  "owned": [
+   "cowboy",
+   "ninja",
+   "chef",
+   "astro",
+   "pirate",
+   "wizard"
+  ]
+ }
+}
