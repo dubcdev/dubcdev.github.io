@@ -1,0 +1,9 @@
+{
+ "wood":    {"file":"2026-12-27-enchanted-wood.mp4","lines":["ENCHANTED WOOD","4 lost critters to find"]},
+ "logs":    {"file":"2026-12-28-rolling-logs.mp4","lines":["ROLLING LOGS","Ninja Snake slips right by"]},
+ "wheel":   {"file":"2026-12-29-lucky-wheel-spin.mp4","lines":["ONE LUCKY SPIN","where will it stop?"]},
+ "sea":     {"file":"2026-12-30-across-the-sea.mp4","lines":["ACROSS THE SEA","hop, hop, don't get wet"]},
+ "nye":     {"file":"2026-12-31-last-parade.mp4","lines":["LAST PARADE OF 2026","everybody gets home"]},
+ "newyear": {"file":"2027-01-01-new-year-parade.mp4","lines":["NEW YEAR, NEW PARADE","first 5 critters home"]},
+ "boing":   {"file":"2027-01-02-meatballs-boing.mp4","lines":["BUBBLE SHIELD ON","meatballs just go boing"]}
+}

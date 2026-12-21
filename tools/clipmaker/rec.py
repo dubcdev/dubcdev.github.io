@@ -67,6 +67,20 @@ async (cfg) => {
 }
 """
 
+# Lucky Wheel scene (cfg.wheel): opens the real wheel, spins once and holds on the prize the game picks
+WHEEL_JS = r"""
+async (cfg) => {
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  window.__t.openWheel(); await sleep(400);
+  window.__recStart = true; await sleep(cfg.lead || 1500);
+  window.__t.spinWheel(); await sleep(200);
+  const el = document.getElementById('wheelPrize'), t0 = Date.now();
+  while (el.hidden && Date.now() - t0 < 12000) await sleep(50);
+  await sleep(cfg.tail || 3500);
+  return {ok: !el.hidden, prize: el.innerText};
+}
+"""
+
 async def record(name, cfg):
     os.makedirs(f'{OUT}/{name}', exist_ok=True)
     async with async_playwright() as p:
@@ -92,7 +106,7 @@ async def record(name, cfg):
             await cdp.send('Page.screencastFrameAck', {'sessionId': ev['sessionId']})
         cdp.on('Page.screencastFrame', lambda ev: asyncio.ensure_future(on_frame(ev)))
         await cdp.send('Page.startScreencast', {'format': 'jpeg', 'quality': 92, 'everyNthFrame': 1, 'maxWidth': 920, 'maxHeight': 1636})
-        task = asyncio.ensure_future(page.evaluate(SCENE_JS, cfg))
+        task = asyncio.ensure_future(page.evaluate(WHEEL_JS if cfg.get('wheel') else SCENE_JS, cfg))
         while not await page.evaluate('!!window.__recStart'):
             await asyncio.sleep(0.02)
         recording['on'] = True
