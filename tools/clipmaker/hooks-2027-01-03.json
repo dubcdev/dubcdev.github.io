@@ -1,0 +1,51 @@
+{
+ "hawk": {
+  "file": "2027-01-03-hawk-alert.mp4",
+  "lines": [
+   "HAWK ALERT!",
+   "keep the parade moving"
+  ]
+ },
+ "ghost": {
+  "file": "2027-01-04-ghost-wizard.mp4",
+  "lines": [
+   "GHOST WIZARD",
+   "floats right through hedges"
+  ]
+ },
+ "unlock": {
+  "file": "2027-01-05-pirate-unlocked.mp4",
+  "lines": [
+   "NEW SNAKE UNLOCKED",
+   "5 stickers = Pirate Snake"
+  ]
+ },
+ "nap": {
+  "file": "2027-01-06-sleepy-hawk.mp4",
+  "lines": [
+   "SLEEPY HAWK",
+   "tiptoe the critters home"
+  ]
+ },
+ "gold3": {
+  "file": "2027-01-07-three-golden.mp4",
+  "lines": [
+   "3 GOLDEN DUCKLINGS",
+   "each one counts x3"
+  ]
+ },
+ "course": {
+  "file": "2027-01-08-obstacle-course.mp4",
+  "lines": [
+   "OBSTACLE COURSE",
+   "hop the goo, dodge the rocks"
+  ]
+ },
+ "nine": {
+  "file": "2027-01-09-nine-critters.mp4",
+  "lines": [
+   "9 LOST CRITTERS",
+   "can Wizard Snake save them all?"
+  ]
+ }
+}
