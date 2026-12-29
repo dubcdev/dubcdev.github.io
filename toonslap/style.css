@@ -1,0 +1,34 @@
+@font-face{font-family:Bebas;src:url(bebas-neue.woff2);font-display:swap}
+@font-face{font-family:Archivo;src:url(archivo.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:"Patrick Hand";src:url(patrick-hand.woff2);font-display:swap}
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{color-scheme:light;--k:#111;--y:#ffe566;--on:#111111;--m:#514a28;--h:#6e6432;--a:#e6dcff;--b:#c2adff;--p:#5a2fd6;--g:#3c3c44}
+html{background:var(--a)}
+body{margin:0;color:var(--k);font:500 17px/1.4 Archivo,system-ui,sans-serif;min-height:100vh;overflow-x:clip}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:url(glow.webp) 0 0/100% 100% no-repeat,linear-gradient(var(--a),var(--b))}
+main{max-width:480px;margin:auto;padding:26px 22px 40px}
+h1,h2{font-family:Bebas,Archivo,sans-serif;font-weight:400;line-height:1;letter-spacing:.5px}
+h1{font-size:clamp(38px,11.4vw,52px);margin:0 0 20px;text-align:center;text-wrap:balance}h2{font-size:34px;margin:26px 0 10px}
+#paper{width:min(100%,calc(78vh*.6));background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 14px 34px #0f1a2a29;margin:0 auto 24px;animation:pop .55s cubic-bezier(.2,1.5,.4,1)}canvas{display:block;width:100%;aspect-ratio:3/5}
+@keyframes pop{from{transform:scale(.86)}}
+button,input,textarea{font:inherit;border:0;border-radius:18px;min-height:56px}
+button{cursor:pointer;background:#fff;color:inherit;padding:10px 20px}button:active{transform:scale(.97)}button:disabled{opacity:.6;cursor:progress}
+.big{display:block;width:100%;min-height:60px;border-radius:30px;font-weight:700;font-size:19px;letter-spacing:-.01em;background:var(--p);color:#fff;margin-top:16px}
+label{display:block;margin:18px 6px 8px}
+textarea,input{width:100%;padding:14px 18px;background:#ffffffd0;color:inherit}::placeholder{color:var(--g);opacity:1}
+/* the coloured paper, with characters on its edge */
+.crew{display:flex;justify-content:space-between;align-items:flex-end;height:84px;margin:6px 10px -14px}.crew img{height:100%;max-width:23%;object-fit:contain;object-position:bottom}
+.sheet{position:relative;margin:0 -22px;padding:34px 24px 26px;color:var(--on);background:linear-gradient(var(--y),var(--y)) 0 30px/100% 100% no-repeat}.sheet:before{content:"";position:absolute;inset:0;background:url(sheet.webp) 50% 0/100% auto no-repeat}.sheet>*{position:relative}
+.full{min-height:calc(100vh - 170px);margin-bottom:-40px;box-sizing:border-box}
+.sheet>label:first-child{font:400 46px/1 Bebas,sans-serif;letter-spacing:.5px;margin-top:0}
+#what{display:block;padding:0 2px;border-radius:0;font:400 27px/38px "Patrick Hand",cursive;min-height:114px;background:repeating-linear-gradient(transparent 0 36px,#7fb2e6 36px 37.5px,transparent 37.5px 38px) local}#what::placeholder{color:var(--h)}.sheet .small{color:var(--m)}
+#more{display:block;margin:0 auto 10px}.picks{display:grid;gap:10px}.picks button{text-align:left;line-height:1.3;font-size:19px;padding:12px 20px;box-shadow:0 1px 0 #0001,0 4px 14px #0f1a2a12}.picks small{display:block;font-size:15px;color:var(--g)}.picks button[aria-pressed=true]{background:var(--p);color:#fff}.picks button[aria-pressed=true] small{color:#c9c9cf}
+#words input{background:#fff;box-shadow:none}.row{display:flex;gap:10px}.row button{flex:none;font-weight:700;background:#fff;border-radius:28px}
+.small{font-size:15px;color:var(--g);text-align:center;margin:12px 0 0}#msg{background:var(--k);color:#fff;border-radius:18px;padding:16px 20px;margin:14px 0 18px}#msg:empty{display:none}
+a{color:inherit;text-underline-offset:4px}.get{display:block;text-align:center;background:#fff;border-radius:30px;padding:18px;font-weight:700;text-decoration:none;margin-top:12px}
+footer{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center;align-items:center;margin-top:28px;font-size:15px;color:var(--g)}.link{background:none;text-decoration:underline;text-underline-offset:4px;padding:0;min-height:44px}
+:focus-visible{outline:3px solid #2b6fd6;outline-offset:3px}.hidden-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.text{background:#fff;border-radius:18px;padding:8px 24px 24px;box-shadow:0 4px 20px #0f1a2a12}
+@media(min-width:525px){.sheet{border-radius:0 0 18px 18px;overflow:clip;overflow-clip-margin:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.back{text-align:center;margin:0 0 20px}.back a{font:400 26px/1 Bebas,sans-serif;letter-spacing:1px;text-decoration:none;display:inline-block;padding:10px}
